@@ -30,7 +30,7 @@
     <meta name="twitter:image" content="https://navikite.com/assets/home-map-preview-finse.png" />
     <link rel="icon" href="assets/navikite-icon.png" />
     <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <script src="script.js?v=video-20261202" defer></script>
   </head>
   <body>
     <header class="site-header" aria-label="Main navigation">
@@ -78,11 +78,10 @@
           <h2 id="video-title" data-i18n="videoTitle">Se NaviKite i bruk.</h2>
           <p data-i18n="videoText">En praktisk gjennomgang av hovedfunksjonene i appen.</p>
         </div>
-        <div class="video-frame video-frame-disabled" aria-label="Videoguide midlertidig utilgjengelig" data-i18n-aria-label="videoUnavailableLabel">
-          <div class="video-placeholder" aria-hidden="true">
-            <span class="video-placeholder-mark">NK</span>
-          </div>
-          <div class="video-coming-soon" data-i18n="videoComingSoon">Oppdatert video kommer snart</div>
+        <div class="video-frame">
+          <iframe data-intro-video title="NaviKite videoguide på norsk"
+            loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </section>
 

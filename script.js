@@ -183,9 +183,22 @@ const translations = {
 
 let currentLanguage = "no";
 
+const introVideos = {
+  no: { id: "6uaX7ZNxJ-0", title: "NaviKite videoguide på norsk" },
+  en: { id: "90suQ4GyFyA", title: "NaviKite video guide in English" },
+};
+
 function applyLanguage(language) {
   currentLanguage = language;
   document.documentElement.lang = language;
+
+  const player = document.querySelector("[data-intro-video]");
+  if (player) {
+    const { id, title } = introVideos[language];
+    const source = `https://www.youtube-nocookie.com/embed/${id}`;
+    if (player.src !== source) player.src = source;
+    player.title = title;
+  }
 
   document.querySelectorAll("[data-i18n]").forEach((node) => {
     const key = node.dataset.i18n;
