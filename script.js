@@ -9,7 +9,7 @@ const translations = {
     heroEyebrow: "NaviKite",
     heroTitle: "Navigasjon laget av og for snøkitere.",
     heroLead:
-      "NaviKite gir retning, avstand og enkle oppdateringer når telefonen ligger pakket bort og fjellet krever fokus. På sikt ønsker vi også å vise oppdaterte hensynssoner, slik at kitere lettere kan planlegge rundt sårbare villreinområder og gjeldende lokale råd.",
+      "NaviKite er skreddersydd for snøkitere i den norske fjellheimen. Først og fremst er det et navigasjonsverktøy, med eller uten mobildekning. Du får retning og avstand lest opp og kan sjekke kursen med et raskt blikk på telefonen eller klokka. Du kan også planlegge ruta før avgang og loggføre turen underveis. Når sonedata er tilgjengelige, viser NaviKite verne- og hensynssoner på kartet, så du lettere kan legge ruta utenom.",
     downloadApp: "Last ned i App Store",
     videoEyebrow: "Videoguide",
     videoTitle: "Se NaviKite i bruk.",
@@ -98,7 +98,7 @@ const translations = {
     heroEyebrow: "NaviKite",
     heroTitle: "Navigation made by and for snowkiters.",
     heroLead:
-      "NaviKite provides direction, distance and simple readouts when the phone is packed away and the mountain needs your focus. Over time, we also want to show updated advisory zones so kiters can plan around sensitive wild reindeer areas and current local guidance.",
+      "NaviKite is built for snowkiters in the Norwegian mountains. It’s a navigation tool first, with or without mobile coverage. Hear your direction and distance read aloud, or check your course at a glance on your phone or watch. You can also plan your route before setting off and log your trip as you go. When zone data is available, NaviKite shows protected and sensitive areas on the map to help you plan a route around them.",
     downloadApp: "Download on the App Store",
     videoEyebrow: "Video guide",
     videoTitle: "See NaviKite in action.",
