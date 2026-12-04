@@ -59,30 +59,21 @@
       </section>
 
       <section class="guide-layout">
-        <nav class="guide-toc" aria-label="Guide sections">
-          <a href="#quick">Kortversjon</a>
-          <a href="#start">Kom i gang</a>
-          <a href="#navigation">Navigasjon og kart</a>
-          <a href="#buttons">Forsideknapper</a>
-          <a href="#community">Community</a>
-          <a href="#routes">Ruter og GPX</a>
-          <a href="#voice">Tale og Siri</a>
-          <a href="#watch">Apple Watch og Garmin</a>
-          <a href="#plan">Plan og TurTips</a>
-          <a href="#offline">Offline-kart</a>
-          <a href="#restricted">Restriksjonssoner</a>
-          <a href="#logs">Turlogg</a>
-          <a href="#trouble">Feilsøking</a>
+        <nav class="guide-toc" aria-label="Innhold i brukerguiden">
+          <a href="#quick">Kom i gang på ett minutt</a>
+          <a href="#journey-plan">1. Planlegg turen</a>
+          <a href="#journey-ready">2. Før avgang</a>
+          <a href="#start">3. Start turen</a>
+          <a href="#journey-travel">4. Underveis</a>
+          <a href="#journey-change">5. Når planen endrer seg</a>
+          <a href="#journey-after">6. Etter turen</a>
+          <a href="#reference">Finn en funksjon</a>
         </nav>
 
         <div class="guide-sections">
-          <details id="quick" class="guide-card">
-            <summary>Kortversjon</summary>
-            <p>
-              NaviKite er et navigasjonshjelpemiddel for snøkitere og fjellfolk.
-              Appen gir retning, avstand og situasjonsforståelse med tale, skjerm,
-              kart, Apple Watch og kompatible Garmin-klokker.
-            </p>
+          <details id="quick" class="guide-card" open>
+            <summary>Kom i gang på ett minutt</summary>
+            <p><strong>Velg mål → sjekk kartet → start navigasjon.</strong> Skal du via flere punkter, bruk <a href="#start">Route Builder</a> i stedet.</p>
             <p>
               NaviKite erstatter ikke kart, kompass, værvurdering eller fjellvett.
               Veiledningen er som regel luftlinje mot destinasjon, ruteveipunkt eller
@@ -90,26 +81,115 @@
             </p>
           </details>
 
-          <details id="start" class="guide-card">
-            <summary>Kom raskt i gang</summary>
+          <details id="journey-plan" class="guide-card">
+            <summary>1. Planlegg turen</summary>
+            <h3>Eksempel: Fra Fagerheim i morgen kl. 10.00</h3>
             <ol>
-              <li>Marker base før du drar hvis du kan få behov for Return to Base.</li>
-              <li>Velg destinasjon med søk, lagret punkt, kartvalg, hytte, rute eller GPX-punkt.</li>
-              <li>Sjekk mål eller rute i kartet før du bekrefter start.</li>
-              <li>Velg Kite for vanlig snøkiting, eller Walk / Ski ved sakte forflytning.</li>
-              <li>Sett lydoppdateringer til 10, 20, 30 eller 60 sekunder, 3 eller 5 minutter, eller kun kommando.</li>
+              <li><strong>Sjekk været først.</strong> Åpne <strong>Plan → Varsel</strong>, finn Fagerheim og se på Yr-varselet for i morgen kl. 10.00. Se særlig på vindretning og vindstyrke rundt planlagt avgang.</li>
+              <li><strong>Se hva som passer med vinden.</strong> Trykk <strong>Bruk vind til TurTips</strong> på raden for kl. 10.00. TurTips åpnes med Fagerheim som startpunkt og vinden fra timen du valgte.</li>
+              <li><strong>Utforsk turmålene.</strong> Trykk på kartet for å åpne det i fullskjerm, og trykk på en markør for å se nærmere på et forslag. Sjekk terreng og restriksjonssoner før du velger ruta. TurTips foreslår turmål, ikke en ferdig rute.</li>
             </ol>
-            <p>
-              Før navigasjon fungerer forsiden som kompass/kartoversikt. Under
-              navigasjon viser NaviKite aktivt mål, avstand og retning. Bruk SCREEN
-              hvis telefonen ligger synlig i armlomme; Exit slår det av igjen.
-            </p>
-            <p>
-              Trykk på kompassrosen på forsiden for å åpne fullskjermkartet. Dette er
-              ment som rask situasjonsforståelse når du stopper og vil se terreng,
-              posisjon, retning, rute og eventuelle restriksjonssoner rundt deg.
-            </p>
+            <p>TurTips hjelper deg å finne et mål du kan kite til og tilbake fra med vinden omtrent fra siden. Det kan bety mindre kryssing på begge etapper. Sjekk også vindvarselet for hjemturen: Vinden kan ha snudd innen du skal tilbake.</p>
+            <figure class="guide-start-figure guide-plan-figure">
+              <img src="assets/guide-turtips-fagerheim.jpg" alt="TurTips i fullskjerm, med Fagerheim øverst og flere turmål i sidevindsektoren sørover" loading="lazy" />
+              <figcaption>Med vindretningen satt til 260° ligger blant annet Rauhelleren og Kolvelægeret i sidevindsektoren sør for Fagerheim. Vindretningen i bildet er valgt manuelt, ikke hentet fra morgendagens varsel.</figcaption>
+            </figure>
+            <p><a href="#plan">Vind og TurTips</a> · <a href="#routes">Bygg en rute eller importer GPX</a> · <a href="#restricted">Sjekk restriksjonssoner</a></p>
           </details>
+
+          <details id="journey-ready" class="guide-card">
+            <summary>2. Før avgang</summary>
+            <p>Last ned kart for området mens du har dekning. Marker basepunktet du vil kunne finne tilbake til. Bruker du klokke eller tale, sjekk at det fungerer før du setter av gårde.</p>
+            <p><a href="#offline">Offline-kart</a> · <a href="#buttons">Basepunkt og Return to Base</a> · <a href="#watch">Koble til klokke</a> · <a href="#voice">Tale og Siri</a></p>
+          </details>
+
+          <details id="start" class="guide-card">
+            <summary>3. Start turen</summary>
+            <p>Skal du til <strong>ett mål</strong>, eller vil du følge <strong>en rute med flere punkter</strong>? Velg det som passer turen.</p>
+            <div class="guide-start-flow">
+              <div>
+                <h3>Til ett mål</h3>
+                <ol>
+                  <li>Trykk <strong>SELECT DEST</strong>. Søk etter et sted, velg et punkt på kartet eller skriv inn koordinater.</li>
+                  <li>Sjekk målet på kartet. Linja viser retningen til målet, ikke en anbefalt trase.</li>
+                  <li>Trykk <strong>CONFIRM</strong> når du er klar. Pila viser retningen, og avstanden viser hvor langt det er til målet.</li>
+                </ol>
+              </div>
+              <figure class="guide-start-figure">
+                <img src="assets/guide-finse-destination.jpg" width="441" height="960" loading="lazy" alt="Bekreftelseskart med én linje fra Finse til Geiterygghytta" />
+                <figcaption>Ett mål. Sjekk linja og avstanden før du trykker Confirm.</figcaption>
+              </figure>
+            </div>
+            <div class="guide-start-flow">
+              <div>
+                <h3>Følg en rute</h3>
+                <ol>
+                  <li>Åpne <strong>ROUTE BUILDER</strong>. Velg en lagret rute, importer GPX eller bygg ruta på kartet.</li>
+                  <li>Sjekk rekkefølgen på punktene, særlig at det første punktet er dit du vil først.</li>
+                  <li>Start ruta og bekreft i kartvisningen. NaviKite viser retning og avstand til neste punkt.</li>
+                </ol>
+              </div>
+              <figure class="guide-start-figure">
+                <img src="assets/guide-finse-waypoints.jpg" width="441" height="960" loading="lazy" alt="Bekreftelseskart med tre nummererte punkter og to etapper" />
+                <figcaption>Flere punkter. Sjekk nummereringen og etappene før du trykker Confirm.</figcaption>
+              </figure>
+            </div>
+            <h3>Ta vare på sporet</h3>
+            <p>Velg logging hvis appen spør når du starter. Du kan også trykke <strong>START LOG</strong> på forsiden uten å starte navigasjon. Etter turen finner du sporet i <strong>Trip Logs</strong>.</p>
+            <p class="guide-example-note">Bildene er fra simulatoren. Rutelinjene er eksempler på appvisningen, ikke turforslag.</p>
+            <p><a href="#navigation">Les pil og kart underveis</a> · <a href="#routes">Mer om ruter og GPX</a> · <a href="#watch">Bruk en klokke</a></p>
+          </details>
+
+          <details id="journey-travel" class="guide-card">
+            <summary>4. Underveis</summary>
+            <p>Les pila og avstanden mot det aktive målet. <strong>Compass</strong> viser retningen i forhold til kompasset. <strong>Travel</strong> viser hvor du skal svinge i forhold til fartsretningen din. Stopp gjerne for å sjekke fullskjermkartet.</p>
+            <div class="guide-travel-examples">
+              <figure class="guide-start-figure">
+                <img src="assets/guide-travel-iphone.png" width="483" height="1050" loading="lazy" alt="Travel-visning på iPhone med stor retningspil og 1,6 km til målet" />
+                <figcaption><strong>iPhone:</strong> Pila viser retningen til målet i forhold til fartsretningen. Avstanden står under pila.</figcaption>
+              </figure>
+              <figure class="guide-start-figure guide-watch-figure">
+                <img src="assets/guide-travel-watch.png" width="416" height="496" loading="lazy" alt="Apple Watch i Travel Mode med retningspil og 2,7 km til målet" />
+                <figcaption><strong>Apple Watch:</strong> Se etter <strong>TRAVEL</strong> øverst og avstanden nederst.</figcaption>
+              </figure>
+              <figure class="guide-start-figure guide-watch-figure">
+                <img src="assets/guide-travel-garmin.png" width="454" height="454" loading="lazy" alt="Garmin i Travel Mode med 2,2 km til målet og 45 grader til høyre" />
+                <figcaption><strong>Garmin:</strong> <strong>RIGHT 45°</strong> betyr at målet ligger 45 grader til høyre for fartsretningen.</figcaption>
+              </figure>
+            </div>
+            <p class="guide-example-note">Separate simulatoreksempler fra iPhone, Apple Watch og Garmin.</p>
+            <p><a href="#navigation">Navigasjon og GPS</a> · <a href="#voice">Tale og Siri</a> · <a href="#watch">Se retningen på klokka</a> · <a href="#community">Del posisjon med andre</a></p>
+          </details>
+
+          <details id="journey-change" class="guide-card">
+            <summary>5. Når planen endrer seg</summary>
+            <p>Velg et nytt mål hvis du vil endre planen. Har du lagret et basepunkt, viser <strong>RETURN TO BASE</strong> retningen tilbake. Linja er fortsatt luftlinje, ikke en vurdering av hvor det er trygt å gå.</p>
+            <p><a href="#buttons">Finn Return to Base, Whiteout og Exit</a> · <a href="#trouble">Feilsøking underveis</a></p>
+          </details>
+
+          <details id="journey-after" class="guide-card">
+            <summary>6. Etter turen</summary>
+            <p>Avslutt loggingen og åpne <strong>Trip Logs</strong>. Velg turen for å se sporet. Derfra kan du dele en GPX-fil eller åpne deling fra kartet for å eksportere rutekart eller rutevideo.</p>
+            <p>Vil du se turen i 3D? Trykk <strong>3D-klipp</strong> ved turen i lista. Der kan du forhåndsvise klippet og eksportere det som video.</p>
+            <figure class="guide-start-figure guide-plan-figure">
+              <video controls playsinline preload="none" aria-label="Eksempel på 3D-klipp fra en kitetur">
+                <source src="assets/guide-3d-clip.mp4" type="video/mp4" />
+                <a href="assets/guide-3d-clip.mp4">Åpne 3D-klippet</a>
+              </video>
+              <figcaption>Eksempel fra 3D-prototypen: Kameraet følger kiteren før det trekker ut og viser terrenget rundt ruta.</figcaption>
+            </figure>
+            <p><a href="#logs">Mer om turlogg og deling</a></p>
+          </details>
+
+          <section id="reference" class="guide-reference" aria-labelledby="reference-title">
+            <h2 id="reference-title">Finn en funksjon</h2>
+            <a href="#navigation">Navigasjon og kart</a><a href="#buttons">Forsideknapper</a>
+            <a href="#community">Community</a><a href="#routes">Ruter og GPX</a>
+            <a href="#voice">Tale og Siri</a><a href="#watch">Apple Watch og Garmin</a>
+            <a href="#plan">Plan og TurTips</a><a href="#offline">Offline-kart</a>
+            <a href="#restricted">Restriksjonssoner</a><a href="#logs">Turlogg</a>
+            <a href="#trouble">Feilsøking</a>
+          </section>
 
           <details id="navigation" class="guide-card">
             <summary>Navigasjon, kart og GPS</summary>
@@ -310,7 +390,7 @@
               I TurTips kan slike punkter fjernes fra TurTips-listen uten å slette selve
               lagrede punktet andre steder i appen.
             </p>
-            <img class="guide-wide-image" src="assets/turtips-map.png" alt="TurTips kart med vindsektor og forslag" />
+            <p><a href="#journey-plan">Se eksempelet fra Fagerheim</a></p>
           </details>
 
           <details id="offline" class="guide-card">
@@ -416,30 +496,21 @@
       </section>
 
       <section class="guide-layout">
-        <nav class="guide-toc" aria-label="Guide sections">
-          <a href="#quick-en">Quick version</a>
-          <a href="#start-en">Get started</a>
-          <a href="#navigation-en">Navigation and maps</a>
-          <a href="#buttons-en">Home buttons</a>
-          <a href="#community-en">Community</a>
-          <a href="#routes-en">Routes and GPX</a>
-          <a href="#voice-en">Voice and Siri</a>
-          <a href="#watch-en">Apple Watch and Garmin</a>
-          <a href="#plan-en">Plan and Trip Tips</a>
-          <a href="#offline-en">Offline charts</a>
-          <a href="#restricted-en">Restricted zones</a>
-          <a href="#logs-en">Trip logs</a>
-          <a href="#trouble-en">Troubleshooting</a>
+        <nav class="guide-toc" aria-label="Guide contents">
+          <a href="#quick-en">Get started in one minute</a>
+          <a href="#journey-plan-en">1. Plan your trip</a>
+          <a href="#journey-ready-en">2. Before you leave</a>
+          <a href="#start-en">3. Start your trip</a>
+          <a href="#journey-travel-en">4. On the move</a>
+          <a href="#journey-change-en">5. When plans change</a>
+          <a href="#journey-after-en">6. After the trip</a>
+          <a href="#reference-en">Find a feature</a>
         </nav>
 
         <div class="guide-sections">
-          <details id="quick-en" class="guide-card">
-            <summary>Quick version</summary>
-            <p>
-              NaviKite is a navigation aid for snowkiters and mountain users.
-              It gives direction, distance and situational awareness through
-              voice, screen, maps, Apple Watch and compatible Garmin watches.
-            </p>
+          <details id="quick-en" class="guide-card" open>
+            <summary>Get started in one minute</summary>
+            <p><strong>Choose a destination → check the map → start navigation.</strong> Going via several waypoints? Use <a href="#start-en">Route Builder</a> instead.</p>
             <p>
               NaviKite does not replace maps, compass, weather judgement or
               mountain sense. Guidance is usually a straight-line direction
@@ -448,28 +519,115 @@
             </p>
           </details>
 
-          <details id="start-en" class="guide-card">
-            <summary>Get started</summary>
+          <details id="journey-plan-en" class="guide-card">
+            <summary>1. Plan your trip</summary>
+            <h3>Example: Setting off from Fagerheim tomorrow at 10:00</h3>
             <ol>
-              <li>Mark base before you leave if you may need Return to Base.</li>
-              <li>Choose a destination by search, saved point, map selection, hut, route or GPX point.</li>
-              <li>Check the destination or route on the map before confirming start.</li>
-              <li>Use Kite for normal snowkiting, or Walk / Ski for slow travel.</li>
-              <li>Set audio readouts to 10, 20, 30 or 60 seconds, 3 or 5 minutes, or command only.</li>
+              <li><strong>Check the weather first.</strong> Open <strong>Plan → Forecast</strong>, find Fagerheim and look at the Yr forecast for tomorrow at 10:00. Pay particular attention to wind direction and speed around your planned departure.</li>
+              <li><strong>See what suits the wind.</strong> Tap <strong>Use wind for Trip Tips</strong> on the 10:00 row. Trip Tips opens with Fagerheim as the starting point and the forecast wind for the hour you selected.</li>
+              <li><strong>Explore the destinations.</strong> Tap the map to open it full screen, then tap a marker to look at a suggestion. Check the terrain and restricted zones before choosing your route. Trip Tips suggests destinations, not a ready-made route.</li>
             </ol>
-            <p>
-              Before navigation starts, the home screen works as a compass and
-              map overview. During navigation NaviKite shows the active target,
-              distance and direction. Use SCREEN when the phone is visible in
-              an arm sleeve; Exit turns it off again.
-            </p>
-            <p>
-              Tap the compass rose on the home screen to open the fullscreen
-              map. This is meant for quick situational awareness when you stop
-              and want to see terrain, position, heading, route and any
-              restricted zones around you.
-            </p>
+            <p>Trip Tips helps you find somewhere you can kite to and back from with the wind roughly across your path. That can mean less tacking on both legs. Check the forecast for your return, too: the wind may have shifted by then.</p>
+            <figure class="guide-start-figure guide-plan-figure">
+              <img src="assets/guide-turtips-fagerheim.jpg" alt="Full-screen Trip Tips map with Fagerheim near the top and several destinations in the crosswind sector to the south" loading="lazy" />
+              <figcaption>With the wind direction set to 260°, Rauhelleren and Kolvelægeret are among the destinations in the crosswind sector south of Fagerheim. The wind direction was set manually for this example; it is not tomorrow’s forecast.</figcaption>
+            </figure>
+            <p><a href="#plan-en">Wind and Trip Tips</a> · <a href="#routes-en">Build a route or import GPX</a> · <a href="#restricted-en">Check restricted zones</a></p>
           </details>
+
+          <details id="journey-ready-en" class="guide-card">
+            <summary>2. Before you leave</summary>
+            <p>Download maps for the area while you have a connection. Mark the base you want to return to. Using a watch or voice guidance? Check that it works before you set off.</p>
+            <p><a href="#offline-en">Offline maps</a> · <a href="#buttons-en">Base and Return to Base</a> · <a href="#watch-en">Connect a watch</a> · <a href="#voice-en">Voice and Siri</a></p>
+          </details>
+
+          <details id="start-en" class="guide-card">
+            <summary>3. Start your trip</summary>
+            <p>Are you heading to <strong>one destination</strong>, or following <strong>a route with several waypoints</strong>? Choose the option that fits your trip.</p>
+            <div class="guide-start-flow">
+              <div>
+                <h3>Head to one destination</h3>
+                <ol>
+                  <li>Tap <strong>SELECT DEST</strong>. Search for a place, pick a point on the map or enter coordinates.</li>
+                  <li>Check the destination on the map. The line shows the direction to your destination, not a recommended route.</li>
+                  <li>Tap <strong>CONFIRM</strong> when ready. The arrow shows the direction and the distance tells you how far away the destination is.</li>
+                </ol>
+              </div>
+              <figure class="guide-start-figure">
+                <img src="assets/guide-finse-destination.jpg" width="441" height="960" loading="lazy" alt="Confirm screen showing a single line from Finse to Geiterygghytta" />
+                <figcaption>One destination. Check the line and distance before tapping Confirm.</figcaption>
+              </figure>
+            </div>
+            <div class="guide-start-flow">
+              <div>
+                <h3>Follow a route</h3>
+                <ol>
+                  <li>Open <strong>ROUTE BUILDER</strong>. Choose a saved route, import a GPX file or build a route on the map.</li>
+                  <li>Check the order of the waypoints, particularly that the first one is where you want to go first.</li>
+                  <li>Start the route and confirm on the map. NaviKite shows direction and distance to the next waypoint.</li>
+                </ol>
+              </div>
+              <figure class="guide-start-figure">
+                <img src="assets/guide-finse-waypoints.jpg" width="441" height="960" loading="lazy" alt="Confirm screen showing three numbered waypoints and two legs" />
+                <figcaption>Several waypoints. Check the numbering and each leg before tapping Confirm.</figcaption>
+              </figure>
+            </div>
+            <h3>Keep a record of your track</h3>
+            <p>Choose to log the trip if the app asks when you start. You can also tap <strong>START LOG</strong> on the home screen without starting navigation. Find the track in <strong>Trip Logs</strong> afterwards.</p>
+            <p class="guide-example-note">The screenshots are from the simulator. The lines illustrate the app, not suggested routes.</p>
+            <p><a href="#navigation-en">Read the arrow and map on the move</a> · <a href="#routes-en">More about routes and GPX</a> · <a href="#watch-en">Use a watch</a></p>
+          </details>
+
+          <details id="journey-travel-en" class="guide-card">
+            <summary>4. On the move</summary>
+            <p>Read the arrow and distance to your active target. <strong>Compass</strong> shows direction relative to the compass. <strong>Travel</strong> shows which way to turn relative to your direction of travel. Stop whenever you need to check the full-screen map.</p>
+            <div class="guide-travel-examples">
+              <figure class="guide-start-figure">
+                <img src="assets/guide-travel-iphone.png" width="483" height="1050" loading="lazy" alt="iPhone Travel view with a large direction arrow and 1.6 km to the destination" />
+                <figcaption><strong>iPhone:</strong> The arrow points towards the destination relative to your direction of travel. Distance is shown below it.</figcaption>
+              </figure>
+              <figure class="guide-start-figure guide-watch-figure">
+                <img src="assets/guide-travel-watch.png" width="416" height="496" loading="lazy" alt="Apple Watch in Travel Mode with a direction arrow and 2.7 km to the destination" />
+                <figcaption><strong>Apple Watch:</strong> Look for <strong>TRAVEL</strong> at the top and the distance at the bottom.</figcaption>
+              </figure>
+              <figure class="guide-start-figure guide-watch-figure">
+                <img src="assets/guide-travel-garmin.png" width="454" height="454" loading="lazy" alt="Garmin in Travel Mode with 2.2 km to the destination and 45 degrees to the right" />
+                <figcaption><strong>Garmin:</strong> <strong>RIGHT 45°</strong> means the destination is 45 degrees to the right of your direction of travel.</figcaption>
+              </figure>
+            </div>
+            <p class="guide-example-note">Separate simulator examples from iPhone, Apple Watch and Garmin.</p>
+            <p><a href="#navigation-en">Navigation and GPS</a> · <a href="#voice-en">Voice and Siri</a> · <a href="#watch-en">Check direction on your watch</a> · <a href="#community-en">Share your position</a></p>
+          </details>
+
+          <details id="journey-change-en" class="guide-card">
+            <summary>5. When plans change</summary>
+            <p>Choose a new destination if your plans change. If you marked a base, <strong>RETURN TO BASE</strong> shows the direction back. It still points in a straight line; it does not assess whether the terrain is safe to cross.</p>
+            <p><a href="#buttons-en">Find Return to Base, Whiteout and Exit</a> · <a href="#trouble-en">Troubleshoot on the move</a></p>
+          </details>
+
+          <details id="journey-after-en" class="guide-card">
+            <summary>6. After the trip</summary>
+            <p>Stop logging and open <strong>Trip Logs</strong>. Select a trip to see the track. Share a GPX file from the list, or use the share button on the trip map to export a route map or video.</p>
+            <p>Want to replay the trip in 3D? Tap <strong>3D clip</strong> next to the trip in the list. You can preview the clip and export it as a video.</p>
+            <figure class="guide-start-figure guide-plan-figure">
+              <video controls playsinline preload="none" aria-label="Example 3D clip from a snowkiting trip">
+                <source src="assets/guide-3d-clip.mp4" type="video/mp4" />
+                <a href="assets/guide-3d-clip.mp4">Open the 3D clip</a>
+              </video>
+              <figcaption>Example from the 3D prototype: the camera follows the kiter, then pulls back to reveal the terrain around the route.</figcaption>
+            </figure>
+            <p><a href="#logs-en">More about trip logs and sharing</a></p>
+          </details>
+
+          <section id="reference-en" class="guide-reference" aria-labelledby="reference-title-en">
+            <h2 id="reference-title-en">Find a feature</h2>
+            <a href="#navigation-en">Navigation and maps</a><a href="#buttons-en">Home buttons</a>
+            <a href="#community-en">Community</a><a href="#routes-en">Routes and GPX</a>
+            <a href="#voice-en">Voice and Siri</a><a href="#watch-en">Apple Watch and Garmin</a>
+            <a href="#plan-en">Plan and Trip Tips</a><a href="#offline-en">Offline maps</a>
+            <a href="#restricted-en">Restricted zones</a><a href="#logs-en">Trip logs</a>
+            <a href="#trouble-en">Troubleshooting</a>
+          </section>
 
           <details id="navigation-en" class="guide-card">
             <summary>Navigation, maps and GPS</summary>
@@ -680,7 +838,7 @@
               from the Trip Tips list without deleting the saved point elsewhere
               in the app.
             </p>
-            <img class="guide-wide-image" src="assets/turtips-map.png" alt="Trip Tips map with wind sector and suggestions" />
+            <p><a href="#journey-plan-en">See the Fagerheim example</a></p>
           </details>
 
           <details id="offline-en" class="guide-card">

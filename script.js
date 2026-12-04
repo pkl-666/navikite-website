@@ -238,6 +238,20 @@ document.querySelector("[data-language-toggle]")?.addEventListener("click", () =
 
 applyLanguage("no");
 
+function openGuideSection(hash) {
+  const section = document.getElementById(hash.slice(1));
+  if (!section?.matches(".guide-card, .guide-reference")) return;
+  const language = section.closest("[data-language-content]")?.dataset.languageContent;
+  if (language && language !== currentLanguage) applyLanguage(language);
+  if (section.matches("details")) section.open = true;
+}
+
+document.querySelectorAll('.guide-page a[href^="#"]').forEach((link) => {
+  link.addEventListener("click", () => openGuideSection(link.hash));
+});
+window.addEventListener("hashchange", () => openGuideSection(window.location.hash));
+openGuideSection(window.location.hash);
+
 document.querySelectorAll("[data-app-store-link]").forEach((node) => {
   node.setAttribute("href", APP_STORE_URL);
 });
