@@ -16,7 +16,7 @@
   </header>
   <main class="live-shell">
     <div id="loading" class="live-message"><span class="live-spinner"></span><strong>Loading position</strong></div>
-    <div id="error" class="live-message" hidden><strong>This tracking link is unavailable</strong><span>It may have expired or been replaced.</span></div>
+    <div id="error" class="live-message" role="status" hidden><strong id="error-title"></strong><span id="error-detail"></span></div>
     <div id="live-content" hidden>
       <section class="live-summary">
         <div><p class="live-eyebrow">NaviKite Live Map</p><h1 id="live-person"></h1></div>
@@ -29,6 +29,7 @@
       </section>
       <aside class="live-safety">
         <strong>Not an emergency tracking service</strong>
+        <p id="live-status" role="status" hidden>Could not refresh. Showing the last shared position while retrying.</p>
         <p>Positions can be delayed when mobile coverage is poor. Always check the update age and use the agreed safety plan.</p>
       </aside>
     </div>
