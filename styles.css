@@ -117,10 +117,10 @@ a {
 
 .header-actions {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   align-items: center;
   gap: 0.55rem;
-  width: min(100%, 34rem);
+  width: min(100%, 46rem);
 }
 
 .language-toggle,
@@ -157,6 +157,34 @@ a {
   min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+.nav-button-copy {
+  display: grid;
+  gap: 0.14rem;
+  line-height: 1;
+}
+
+.nav-button-copy strong {
+  font: inherit;
+}
+
+.nav-button-copy small {
+  color: var(--muted);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+
+.nav-button-disabled {
+  cursor: default;
+  opacity: 0.62;
+}
+
+.nav-button-disabled:hover {
+  border-color: var(--line);
+  background: var(--panel-2);
 }
 
 .nav-icon {
@@ -1119,6 +1147,7 @@ footer {
   }
 
   .header-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.4rem;
   }
 
