@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#05080b" />
+  <title>Community-konto bekreftet · NaviKite</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #05080b; color: #f7fbff; }
+    * { box-sizing: border-box; }
+    body { min-height: 100vh; margin: 0; padding: 1.25rem; display: grid; place-items: center; background: radial-gradient(circle at 50% 0, rgba(18, 200, 236, .14), transparent 30rem), #05080b; }
+    main { width: min(100%, 36rem); padding: clamp(1.5rem, 6vw, 3rem); border: 1px solid rgba(255,255,255,.14); border-radius: 1.5rem; background: rgba(17,23,28,.94); box-shadow: 0 1.5rem 5rem rgba(0,0,0,.35); text-align: center; }
+    .brand { display: inline-flex; align-items: center; gap: .65rem; color: #f7fbff; font-size: 1.1rem; font-weight: 850; text-decoration: none; }
+    .brand img { width: 2.4rem; height: 2.4rem; border-radius: .55rem; }
+    .mark { display: grid; place-items: center; width: 5rem; height: 5rem; margin: 2rem auto 1.25rem; border-radius: 50%; background: rgba(49,210,101,.16); color: #31d265; font-size: 2.7rem; font-weight: 800; }
+    .mark.error { background: rgba(239,67,67,.14); color: #ff6868; }
+    .eyebrow { margin: 0 0 .6rem; color: #12c8ec; font-size: .78rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(1.8rem, 7vw, 2.6rem); line-height: 1.12; }
+    p { margin: 1rem 0 0; color: #b7c0c9; font-size: 1.05rem; line-height: 1.6; }
+    .action { display: inline-flex; justify-content: center; margin-top: 1.8rem; padding: .9rem 1.35rem; border-radius: .8rem; background: #12c8ec; color: #051014; font-weight: 850; text-decoration: none; }
+    .foot { margin-top: 1.2rem; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand" href="/">
+      <img src="/assets/navikite-icon.png" alt="" />
+      <span>NaviKite</span>
+    </a>
+    <div id="mark" class="mark" aria-hidden="true">✓</div>
+    <p class="eyebrow">NaviKite Community</p>
+    <h1 id="title">E-posten er bekreftet</h1>
+    <p id="message">Community-kontoen din er aktivert. Åpne NaviKite, gå til Community og logg inn med e-postadressen og passordet du registrerte.</p>
+    <a class="action" href="/">Til navikite.com</a>
+    <p class="foot" id="foot">Du kan lukke denne siden etter innlogging.</p>
+  </main>
+  <script>
+    (() => {
+      const norwegian = !/^en(?:-|$)/i.test(navigator.language || "no");
+      const query = new URLSearchParams(location.search);
+      const fragment = new URLSearchParams(location.hash.replace(/^#/, ""));
+      const error = query.get("error_description") || query.get("error") ||
+        fragment.get("error_description") || fragment.get("error");
+      const confirmed = fragment.has("access_token") || fragment.has("code") ||
+        fragment.get("type") === "signup" || query.get("type") === "signup";
+      history.replaceState(null, "", location.pathname);
+
+      const title = document.getElementById("title");
+      const message = document.getElementById("message");
+      const foot = document.getElementById("foot");
+      const mark = document.getElementById("mark");
+      const action = document.querySelector(".action");
+
+      if (error || !confirmed) {
+        mark.textContent = "!";
+        mark.classList.add("error");
+        title.textContent = norwegian ? "Bekreftelsen ble ikke fullført" : "Email confirmation did not finish";
+        message.textContent = norwegian
+          ? "Lenken kan være utløpt eller allerede brukt. Gå tilbake til NaviKite Community og prøv å logge inn. Hvis det ikke går, be om en ny bekreftelses-e-post."
+          : "The link may have expired or already been used. Return to NaviKite Community and try signing in. If that does not work, request a new confirmation email.";
+        if (!norwegian) {
+          document.documentElement.lang = "en";
+          document.title = "Email confirmation · NaviKite";
+          action.textContent = "Go to navikite.com";
+        }
+        foot.textContent = "";
+      } else if (!norwegian) {
+        document.documentElement.lang = "en";
+        document.title = "Community account confirmed · NaviKite";
+        title.textContent = "Email confirmed";
+        message.textContent = "Your Community account is active. Open NaviKite, go to Community, and sign in with the email address and password you registered.";
+        action.textContent = "Go to navikite.com";
+        foot.textContent = "You can close this page after signing in.";
+      }
+    })();
+  </script>
+</body>
+</html>
