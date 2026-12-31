@@ -1,0 +1,136 @@
+.site-header, .studio-nav, h1, .features > div {
+  display: flex;
+  align-items: center;
+}
+
+.site-header {
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.studio-nav {
+  gap: clamp(0.8rem, 3vw, 2rem);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.studio-nav a {
+  text-decoration: none;
+}
+
+.wrap {
+  width: min(var(--max), 100% - 3rem);
+  margin-inline: auto;
+}
+
+.studio-hero {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(4rem, 7vw, 7.5rem) 0;
+  background: #091528;
+  border-bottom: 1px solid var(--line);
+}
+
+.landscape, .studio-hero::after {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 89% center;
+}
+
+.studio-hero::after {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(90deg, #030b19f5, #041127ca 32%, #04112708 66%),
+              linear-gradient(0deg, #05080b90, transparent 45%);
+}
+
+.eyebrow {
+  letter-spacing: 0.11em;
+}
+
+h1 {
+  gap: 0.19em;
+  font-size: clamp(3.5rem, 6.7vw, 6rem);
+  line-height: 1.1;
+  letter-spacing: -0.055em;
+  font-weight: 850;
+  margin: 0 0 1rem -0.08em;
+}
+
+h1 img {
+  width: 1.04em;
+  height: 1.04em;
+}
+
+.intro {
+  font-size: clamp(1.1rem, 1.55vw, 1.33rem);
+  line-height: 1.53;
+  max-width: min(41vw, 30rem);
+  text-wrap: pretty;
+  margin-bottom: 1.7rem;
+}
+
+.primary-action {
+  gap: 0.65rem;
+  padding: 1rem 1.45rem;
+  font-size: 1.08rem;
+  font-weight: 800;
+}
+
+.primary-action:hover { background: #72e9ff; }
+.studio-nav a:hover, #install a:hover { text-decoration: underline; }
+a:focus-visible, button:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+svg { fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+.requirements {
+  margin: 0.85rem 0 0;
+  font-size: 0.87rem;
+  font-weight: 550;
+  line-height: 1.6;
+  color: #e2ebf8;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  padding: 3.3rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.features > div { align-items: flex-start; gap: 1rem; }
+.features svg { color: var(--cyan); width: 1.65rem; flex: none; stroke-width: 1.6; }
+.features h2 { font-size: 1.25rem; line-height: 1.3; margin: 0 0 0.6rem; font-weight: 760; }
+.features p, #install p { color: #bac7d3; line-height: 1.65; margin-bottom: 0; }
+#install { padding: 3rem 0 3.5rem; max-width: 48rem; scroll-margin-top: 5rem; }
+#install h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.2; }
+#install ol { padding-left: 1.35rem; line-height: 1.65; }
+#install li { padding: 0.25rem 0 0.25rem 0.45rem; }
+#install li::marker { color: var(--cyan); font-weight: bold; }
+#install a { display: inline-block; margin-top: 1rem; color: var(--cyan); text-underline-offset: 0.24rem; }
+
+@media (max-width: 900px) {
+  .features { grid-template-columns: 1fr; gap: 1.6rem; padding: 2.4rem 0; }
+  .intro { max-width: 47vw; }
+  .requirements { max-width: 21rem; }
+}
+
+@media (max-width: 720px) {
+  .studio-hero { padding: clamp(10rem, 54vw, 17rem) 0 2rem; }
+  .landscape { height: clamp(14rem, 63vw, 23rem); object-position: 96% center; }
+  .studio-hero::after { background: linear-gradient(180deg, transparent 18%, #091528 100%) top / 100% clamp(14rem, 63vw, 23rem) no-repeat; }
+  .wrap, footer { width: calc(100% - 2.5rem); }
+  .intro { max-width: 32rem; margin-bottom: 1.35rem; }
+  h1 { font-size: clamp(2.4rem, 12.5vw, 4rem); }
+  .eyebrow { font-size: 0.73rem; color: #83edff; margin-bottom: 0.4rem; }
+  .primary-action { width: 100%; }
+  footer { flex-direction: row; }
+}
+
+@media (max-width: 440px) {
+  .studio-nav a { display: none; }
+}
